@@ -15,6 +15,8 @@ Dependabot :dependabot:
 ### Enabling Security Updates  
 
 
+
+
 - In your fork, click the **Settings** tab
 - In the left hand side navigation, click **Code security and analysis**
 - Enable **Dependabot security updates** or **Grouped security updates**
